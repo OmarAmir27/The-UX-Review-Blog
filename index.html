@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Exo:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />  
+  <title>The UX Review Blog</title>
+  <link rel="stylesheet" href="CSS/styles.css">
+  <link rel="shortcut icon" href="images/favicon.png" type="image/x-icon">
+</head>
+<body>
+  
+  <header class="navbar">
+    <div class="container">
+
+      <div class="flex">
+        <div class="logo">
+          <a href="#hero">The UX <span class="colored">Review</span></a>
+        </div>
+
+        <nav>
+          <ul>
+            <li>
+              <a href="#hero">HOME</a>
+              <svg viewBox="0 0 100 100" width="27" height="27" xmlns="http://www.w3.org/2000/svg">
+                    <polygon
+                        points="50,5 61.8,38.2 98.8,38.2 69.1,61.8 80.9,95.1 50,75 19.1,95.1 30.9,61.8 1.2,38.2 38.2,38.2"
+                        fill="oklch(87.2% .01 258.338)"
+                        stroke="white"
+                        stroke-width="2"
+                    />
+              </svg>
+            </li>
+            <li>
+              <a href="#latest-articles">LATEST ARTICLES</a>
+              <svg viewBox="0 0 100 100" width="27" height="27" xmlns="http://www.w3.org/2000/svg">
+                    <polygon
+                        points="50,5 61.8,38.2 98.8,38.2 69.1,61.8 80.9,95.1 50,75 19.1,95.1 30.9,61.8 1.2,38.2 38.2,38.2"
+                        fill="oklch(87.2% .01 258.338)"
+                        stroke="white"
+                        stroke-width="2"
+                    />
+              </svg>
+            </li>
+            <li>
+              <a href="#authors">AUTHORS</a>
+              <svg viewBox="0 0 100 100" width="27" height="27" xmlns="http://www.w3.org/2000/svg">
+                    <polygon
+                        points="50,5 61.8,38.2 98.8,38.2 69.1,61.8 80.9,95.1 50,75 19.1,95.1 30.9,61.8 1.2,38.2 38.2,38.2"
+                        fill="oklch(87.2% .01 258.338)"
+                        stroke="white"
+                        stroke-width="2"
+                    />
+              </svg>
+            </li>
+            <li><a href="#community">COMMUNITY</a></li>
+          </ul>
+        </nav>
+
+        <div class="btn-subscribe">
+          <a href="#community">SUBSCRIBE NOW</a>
+        </div>
+
+        <div class="icon box-shadow menu-open-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+            <path d="M96 160C96 142.3 110.3 128 128 128L512 128C529.7 128 544 142.3 544 160C544 177.7 529.7 192 512 192L128 192C110.3 192 96 177.7 96 160zM96 320C96 302.3 110.3 288 128 288L512 288C529.7 288 544 302.3 544 320C544 337.7 529.7 352 512 352L128 352C110.3 352 96 337.7 96 320zM544 480C544 497.7 529.7 512 512 512L128 512C110.3 512 96 497.7 96 480C96 462.3 110.3 448 128 448L512 448C529.7 448 544 462.3 544 480z"/>
+          </svg>
+        </div>
+      </div>
+
+
+      <div class="header" id="menu">
+        <div class="menu">
+            <h2>Menu</h2>
+            <div class="icon menu-close-icon">
+                <i class="fa-solid fa-xmark"></i>
+            </div>
+        </div>
+        <ul class="nav-menu">
+            <li><a href="#">HOME</a></li>
+            <li><a href="#">LATEST ARTICLES</a></li>
+            <li><a href="#">AUTHORS</a></li>
+            <li><a href="#">COMMUNITY</a></li>
+        </ul>
+
+        <div class="btn-subscribe box-shadow">SUBSCRIBE NOW</div>
+    </div>
+
+    </div>
+  </header>
+
+  <section class="hero" id="hero">
+    <div class="container">
+      <div class="hero-flex">
+          <div class="content">
+            <span class="trend box-shadow text-shadow">🔥 TRENDING NOW</span>
+            <h2 class="text-shadow">BRUTAL<br><span style="--color:var(--color-red-600);">THOUGHTS</span> <br><span style="--color:var(--color-blue-600)">BOLD IDEAS</span></h2>
+            <p class="box-shadow">Raw, unfiltered content about tech, design, and culture. No sugar-coating, just pure truth that hits different.</p>
+            <div class="btns">
+                <a href="##" class="btn box-shadow btn-start">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+                  <path fill="#ffffff" d="M192 384L88.5 384C63.6 384 48.3 356.9 61.1 335.5L114 247.3C122.7 232.8 138.3 224 155.2 224L250.2 224C326.3 95.1 439.8 88.6 515.7 99.7C528.5 101.6 538.5 111.6 540.3 124.3C551.4 200.2 544.9 313.7 416 389.8L416 484.8C416 501.7 407.2 517.3 392.7 526L304.5 578.9C283.2 591.7 256 576.3 256 551.5L256 448C256 412.7 227.3 384 192 384L191.9 384zM464 224C464 197.5 442.5 176 416 176C389.5 176 368 197.5 368 224C368 250.5 389.5 272 416 272C442.5 272 464 250.5 464 224z"/>
+                </svg>
+                START READING
+              </a>
+              <a href="##" class="btn box-shadow btn-watch">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+                  <path d="M187.2 100.9C174.8 94.1 159.8 94.4 147.6 101.6C135.4 108.8 128 121.9 128 136L128 504C128 518.1 135.5 531.2 147.6 538.4C159.7 545.6 174.8 545.9 187.2 539.1L523.2 355.1C536 348.1 544 334.6 544 320C544 305.4 536 291.9 523.2 284.9L187.2 100.9z"/>
+                </svg>
+                WATCH INTRO
+              </a>
+            </div>
+        </div>
+
+        <div class="img box-shadow" role="img">
+          <span class="box-shadow">FEATURED</span>
+          <img src="images/hero-img.png" alt="Wonderful UX image">
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="latest-articles" id="latest-articles">
+    <div class="container">
+      <div class="flex-article">
+
+        <div class="content-right">
+
+          <div class="content-right-header">
+            <h2>LATEST ARTICLES</h2>
+            <span class="trend box-shadow text-shadow"  style="--rotate:3deg;">🔥 FRESH CONTENT</span>
+          </div>
+
+          <div class="cards">
+
+            <div class="card box-shadow">
+              <div class="img" role="img">
+                <span>NEW</span>
+                <img src="images/user-engagement-2.jpg" loading="lazy" alt="Wonderful UX image">
+              </div>
+
+              <div class="card-caption">
+                <span class="box-shadow" style="--color:black;--bgc:var(--color-yellow-300);--rotate:15deg;">TECH</span>
+                <h3>Why Your Website Needs More Edge</h3>
+                <p>Exploring the psychological impact of bold, unapologetic design choices on user engagement and brand perception in the digital age</p>
+                <div class="card-footer">
+                  <ul>
+                    <li><i class="fa-solid fa-user"></i>BY ALEX BRUTAL</li>
+                    <li><i class="fa-solid fa-calendar"></i>JAN 8, 2025</li>
+                    <li><i class="fa-solid fa-clock"></i>5 MIN READ</li>
+                    <li class="heart"><i class="fa-solid fa-heart"></i>127</li>
+                  </ul>
+                </div>
+              </div>
+
+            </div>
+
+            <div class="card box-shadow">
+              <div class="img" role="img">
+                <span style="--color:white;--bgc:var(--color-blue-500);--rotate:-15deg;">HOT</span>
+                <img src="images/guide-to-typography.avif" loading="lazy" alt="typography image">
+              </div>
+
+              <div class="card-caption">
+                <span class="box-shadow" style="--color:black;--bgc:var(--color-green-300);--rotate:1deg;">DESIGN</span>
+                <h3>Typography That Screams</h3>
+                <p>How to choose and implement bold typography that commands attention without sacrificing readability or user experience</p>
+                <div class="card-footer">
+                  <ul>
+                    <li><i class="fa-solid fa-user"></i>BY Arnold Reeve</li>
+                    <li><i class="fa-solid fa-calendar"></i>JAN 6, 2025</li>
+                    <li><i class="fa-solid fa-clock"></i>7 MIN READ</li>
+                    <li class="heart"><i class="fa-solid fa-heart"></i>89</li>
+                  </ul>
+                </div>
+              </div>
+
+            </div>
+            
+
+            <div class="card box-shadow">
+              <div class="img" role="img">
+                <span style="--color:white;--bgc:var(--color-purple-500);--rotate:35deg;">VIRAL</span>
+                <img src="images/anti-instagram.jpg" loading="lazy" alt="anti instagram image">
+              </div>
+
+              <div class="card-caption">
+                <span class="box-shadow" style="--color:black;--bgc:var(--color-pink-300);--rotate:-5deg;">CULTURE</span>
+                <h3>The Anti-Instagram Movement</h3>
+                <p>Young creators are abandoning polished feeds for raw, authentic content that celebrates imperfection and real human connection.</p>
+                <div class="card-footer">
+                  <ul>
+                    <li><i class="fa-solid fa-user"></i>BY MIKE EDGE</li>
+                    <li><i class="fa-solid fa-calendar"></i>JAN 4, 2025</li>
+                    <li><i class="fa-solid fa-clock"></i>4 MIN READ</li>
+                    <li class="heart"><i class="fa-solid fa-heart"></i>203</li>
+                  </ul>
+                </div>
+              </div>
+
+            </div>
+
+            <div style="margin-inline: auto;">
+              <a href="##" class="btn box-shadow btn-start"><i class="fa-solid fa-plus" style="padding-right: 20px;"></i>LOAD MORE ARTICLES</a>
+            </div>
+            
+          </div>
+
+
+        </div>
+
+        <div class="content-left">
+          <div class="cards">
+            
+            <div class="card box-shadow">
+              <h3>TRENDING NOW</h3>
+              <div class="item">
+                <span class="number" style="--color:red;">01</span>
+                <div class="caption">
+                  <h4>The Death of Minimalism</h4>
+                  <p>12.5K reads • 🔥 Trending</p>
+                </div>
+              </div>
+
+              <div class="item">
+                <span class="number" style="--color:var(--color-blue-600);">02</span>
+                <div class="caption">
+                  <h4>Chaos as a Design System</h4>
+                  <p>8.2K reads • ⚡ Rising</p>
+                </div>
+              </div>
+
+              <div class="item">
+                <span class="number" style="--color:var(--color-purple-600);">03</span>
+                <div class="caption">
+                  <h4>Digital Rebellion</h4>
+                  <p>6.7K reads • 💥 Hot</p>
+                </div>
+              </div>
+            </div>
+            
+            <div class="card box-shadow">
+              <h3>CATEGORIES</h3>
+
+              <div class="items">
+                <div class="category-item">
+                  <h4>TECH (24)</h4>
+                </div>
+
+                <div class="category-item" style="--bgc: var(--color-green-100)">
+                  <h4>DESIGN (18)</h4>
+                </div>
+
+                <div class="category-item" style="--bgc: var(--color-purple-100)">
+                  <h4>CULTURE (15)</h4>
+                </div>
+
+                <div class="category-item" style="--bgc: var(--color-blue-100)">
+                  <h4>OPINION (12)</h4>
+                </div>
+
+                <div class="category-item" style="--bgc: var(--color-pink-100)">
+                  <h4>TUTORIALS (9)</h4>
+                </div>
+
+                </div>
+
+            </div>
+
+          </div>
+        </div>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="authors-section text-center" id="authors">
+    <div class="container">
+      <div class="header">
+        <h2>MEET THE AUTHORS</h2>
+        <p>The rebels behind the brutal truth</p>
+        <div class="underline"></div>
+      </div>
+      <div class="cards">
+
+        <div class="card box-shadow">
+
+          <span class="budge" style="--color:white;--bgc:var(--color-red-500);--rotate:5deg;">FOUNDER</span>
+          <div class="img" role="img">
+            <img src="images/avatar-1.jpg" loading="lazy" alt="ALEX BRUTAL photo">
+          </div>
+          <h3>ALEX BRUTAL</h3>
+          <span class="role">Tech Critic & Design Rebel</span>
+          <p>Destroying conventional wisdom one article at a time. 10+ years fighting the good fight against boring design and corporate BS.</p>
+          <div class="social-links">
+            <ul>
+              <li>
+                <a href="https://twitter.com" target="_blank">
+                  <svg class="svg-inline--fa fa-twitter text-lg" aria-hidden="true" focusable="false" data-prefix="fab" data-icon="twitter" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" data-fa-i2svg=""><path fill="currentColor" d="M459.37 151.716c.325 4.548.325 9.097.325 13.645 0 138.72-105.583 298.558-298.558 298.558-59.452 0-114.68-17.219-161.137-47.106 8.447.974 16.568 1.299 25.34 1.299 49.055 0 94.213-16.568 130.274-44.832-46.132-.975-84.792-31.188-98.112-72.772 6.498.974 12.995 1.624 19.818 1.624 9.421 0 18.843-1.3 27.614-3.573-48.081-9.747-84.143-51.98-84.143-102.985v-1.299c13.969 7.797 30.214 12.67 47.431 13.319-28.264-18.843-46.781-51.005-46.781-87.391 0-19.492 5.197-37.36 14.294-52.954 51.655 63.675 129.3 105.258 216.365 109.807-1.624-7.797-2.599-15.918-2.599-24.04 0-57.828 46.782-104.934 104.934-104.934 30.213 0 57.502 12.67 76.67 33.137 23.715-4.548 46.456-13.32 66.599-25.34-7.798 24.366-24.366 44.833-46.132 57.827 21.117-2.273 41.584-8.122 60.426-16.243-14.292 20.791-32.161 39.308-52.628 54.253z"></path></svg><!-- <i class="fa-brands fa-twitter text-lg"></i> Font Awesome fontawesome.com -->
+                </a>
+              </li>
+              <li>
+                <a href="https://linkedin.com" target="_blank">
+                  <svg class="svg-inline--fa fa-linkedin text-lg" aria-hidden="true" focusable="false" data-prefix="fab" data-icon="linkedin" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"></path></svg><!-- <i class="fa-brands fa-linkedin text-lg"></i> Font Awesome fontawesome.com -->
+                </a>
+              </li>
+              <li>
+                <a href="https://instagram.com" target="_blank">
+                  <svg class="svg-inline--fa fa-instagram text-lg" aria-hidden="true" focusable="false" data-prefix="fab" data-icon="instagram" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"></path></svg><!-- <i class="fa-brands fa-instagram text-lg"></i> Font Awesome fontawesome.com -->
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          
+
+        </div>
+
+        <div class="card box-shadow" style="--bgc:var(--color-green-100);">
+
+          <span class="budge" style="--color:white;--bgc:var(--color-blue-500);--rotate:-5deg;">LEAD</span>
+          <div class="img" role="img">
+            <img src="images/avatar-2.jpg" loading="lazy" alt="Arnold Reeve photo">
+          </div>
+          <h3>Arnold Reeve</h3>
+          <span class="role">UX Anarchist & Visual Provocateur</span>
+          <p>Challenging design norms and creating chaos that actually works. Former corporate designer turned rebel with a cause.</p>
+          <div class="social-links">
+            <ul>
+              <li>
+                <a href="https://twitter.com" target="_blank">
+                  <svg class="svg-inline--fa fa-twitter text-lg" aria-hidden="true" focusable="false" data-prefix="fab" data-icon="twitter" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" data-fa-i2svg=""><path fill="currentColor" d="M459.37 151.716c.325 4.548.325 9.097.325 13.645 0 138.72-105.583 298.558-298.558 298.558-59.452 0-114.68-17.219-161.137-47.106 8.447.974 16.568 1.299 25.34 1.299 49.055 0 94.213-16.568 130.274-44.832-46.132-.975-84.792-31.188-98.112-72.772 6.498.974 12.995 1.624 19.818 1.624 9.421 0 18.843-1.3 27.614-3.573-48.081-9.747-84.143-51.98-84.143-102.985v-1.299c13.969 7.797 30.214 12.67 47.431 13.319-28.264-18.843-46.781-51.005-46.781-87.391 0-19.492 5.197-37.36 14.294-52.954 51.655 63.675 129.3 105.258 216.365 109.807-1.624-7.797-2.599-15.918-2.599-24.04 0-57.828 46.782-104.934 104.934-104.934 30.213 0 57.502 12.67 76.67 33.137 23.715-4.548 46.456-13.32 66.599-25.34-7.798 24.366-24.366 44.833-46.132 57.827 21.117-2.273 41.584-8.122 60.426-16.243-14.292 20.791-32.161 39.308-52.628 54.253z"></path></svg><!-- <i class="fa-brands fa-twitter text-lg"></i> Font Awesome fontawesome.com -->
+                </a>
+              </li>
+              <li>
+                <a href="https://linkedin.com" target="_blank">
+                  <svg class="svg-inline--fa fa-linkedin text-lg" aria-hidden="true" focusable="false" data-prefix="fab" data-icon="linkedin" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"></path></svg><!-- <i class="fa-brands fa-linkedin text-lg"></i> Font Awesome fontawesome.com -->
+                </a>
+              </li>
+              <li>
+                <a href="https://instagram.com" target="_blank">
+                  <svg class="svg-inline--fa fa-instagram text-lg" aria-hidden="true" focusable="false" data-prefix="fab" data-icon="instagram" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"></path></svg><!-- <i class="fa-brands fa-instagram text-lg"></i> Font Awesome fontawesome.com -->
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          
+
+        </div>
+
+        <div class="card box-shadow" style="--bgc:var(--color-pink-100);">
+
+          <span class="budge" style="--color:white;--bgc:var(--color-red-500);--rotate:45deg;">VIRAL</span>
+          <div class="img" role="img">
+            <img src="images/avatar-3.jpg" loading="lazy" alt="MIKE EDGE photo">
+          </div>
+          <h3>MIKE EDGE</h3>
+          <span class="role">Cultural Critic & Trend Destroyer</span>
+          <p>Dissecting digital culture and exposing the truth behind viral trends. No filter, just facts that cut through the noise.</p>
+          <div class="social-links">
+            <ul>
+              <li>
+                <a href="https://twitter.com" target="_blank">
+                  <svg class="svg-inline--fa fa-twitter text-lg" aria-hidden="true" focusable="false" data-prefix="fab" data-icon="twitter" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" data-fa-i2svg=""><path fill="currentColor" d="M459.37 151.716c.325 4.548.325 9.097.325 13.645 0 138.72-105.583 298.558-298.558 298.558-59.452 0-114.68-17.219-161.137-47.106 8.447.974 16.568 1.299 25.34 1.299 49.055 0 94.213-16.568 130.274-44.832-46.132-.975-84.792-31.188-98.112-72.772 6.498.974 12.995 1.624 19.818 1.624 9.421 0 18.843-1.3 27.614-3.573-48.081-9.747-84.143-51.98-84.143-102.985v-1.299c13.969 7.797 30.214 12.67 47.431 13.319-28.264-18.843-46.781-51.005-46.781-87.391 0-19.492 5.197-37.36 14.294-52.954 51.655 63.675 129.3 105.258 216.365 109.807-1.624-7.797-2.599-15.918-2.599-24.04 0-57.828 46.782-104.934 104.934-104.934 30.213 0 57.502 12.67 76.67 33.137 23.715-4.548 46.456-13.32 66.599-25.34-7.798 24.366-24.366 44.833-46.132 57.827 21.117-2.273 41.584-8.122 60.426-16.243-14.292 20.791-32.161 39.308-52.628 54.253z"></path></svg><!-- <i class="fa-brands fa-twitter text-lg"></i> Font Awesome fontawesome.com -->
+                </a>
+              </li>
+              <li>
+                <a href="https://linkedin.com" target="_blank">
+                  <svg class="svg-inline--fa fa-linkedin text-lg" aria-hidden="true" focusable="false" data-prefix="fab" data-icon="linkedin" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"></path></svg><!-- <i class="fa-brands fa-linkedin text-lg"></i> Font Awesome fontawesome.com -->
+                </a>
+              </li>
+              <li>
+                <a href="https://instagram.com" target="_blank">
+                  <svg class="svg-inline--fa fa-instagram text-lg" aria-hidden="true" focusable="false" data-prefix="fab" data-icon="instagram" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"></path></svg><!-- <i class="fa-brands fa-instagram text-lg"></i> Font Awesome fontawesome.com -->
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <section class="community-section" id="community">
+    <div class="container">
+      <div class="header text-center">
+        <h2>JOIN THE REBELLION</h2>
+        <p>Where rebels gather to change the digital world</p>
+        <div class="underline"></div>
+      </div>
+      <div class="content">
+        <div class="item-left">
+          <h3>BECOME PART OF SOMETHING BIGGER</h3>
+          <p class="box-shadow">Join thousands of designers, developers, and digital rebels who are tired of the same old boring content. Our community is where raw ideas meet bold execution and real change happens.</p>
+        
+          <div class="items">
+
+            <div class="item">
+              <div class="img">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M4.5 12.75L9 17.25L19.5 6.75" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div> 
+
+              <div class="caption">
+                <span>Weekly brutal insights newsletter with exclusive content</span>
+              </div>
+            </div>
+
+            <div class="item"> 
+              <div class="img">
+                <svg style="--bgc: var(--color-blue-500);" class="svg-inline--fa fa-discord" aria-hidden="true" focusable="false" data-prefix="fab" data-icon="discord" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512" data-fa-i2svg=""><path fill="currentColor" d="M524.531,69.836a1.5,1.5,0,0,0-.764-.7A485.065,485.065,0,0,0,404.081,32.03a1.816,1.816,0,0,0-1.923.91,337.461,337.461,0,0,0-14.9,30.6,447.848,447.848,0,0,0-134.426,0,309.541,309.541,0,0,0-15.135-30.6,1.89,1.89,0,0,0-1.924-.91A483.689,483.689,0,0,0,116.085,69.137a1.712,1.712,0,0,0-.788.676C39.068,183.651,18.186,294.69,28.43,404.354a2.016,2.016,0,0,0,.765,1.375A487.666,487.666,0,0,0,176.02,479.918a1.9,1.9,0,0,0,2.063-.676A348.2,348.2,0,0,0,208.12,430.4a1.86,1.86,0,0,0-1.019-2.588,321.173,321.173,0,0,1-45.868-21.853,1.885,1.885,0,0,1-.185-3.126c3.082-2.309,6.166-4.711,9.109-7.137a1.819,1.819,0,0,1,1.9-.256c96.229,43.917,200.41,43.917,295.5,0a1.812,1.812,0,0,1,1.924.233c2.944,2.426,6.027,4.851,9.132,7.16a1.884,1.884,0,0,1-.162,3.126,301.407,301.407,0,0,1-45.89,21.83,1.875,1.875,0,0,0-1,2.611,391.055,391.055,0,0,0,30.014,48.815,1.864,1.864,0,0,0,2.063.7A486.048,486.048,0,0,0,610.7,405.729a1.882,1.882,0,0,0,.765-1.352C623.729,277.594,590.933,167.465,524.531,69.836ZM222.491,337.58c-28.972,0-52.844-26.587-52.844-59.239S193.056,219.1,222.491,219.1c29.665,0,53.306,26.82,52.843,59.239C275.334,310.993,251.924,337.58,222.491,337.58Zm195.38,0c-28.971,0-52.843-26.587-52.843-59.239S388.437,219.1,417.871,219.1c29.667,0,53.307,26.82,52.844,59.239C470.715,310.993,447.538,337.58,417.871,337.58Z"></path></svg>
+              </div>
+              <div class="caption">
+                <span>Exclusive community Discord access for real-time discussions</span>
+              </div>
+            </div>
+
+            <div class="item">
+              <div class="img">
+                <svg style="--bgc: var(--color-purple-500);" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/>
+                </svg>
+              </div>
+              <div class="caption">
+                <span>Early access to new articles before they go public</span>
+              </div>
+            </div>
+
+            <div class="item">
+              <div class="img">
+                <svg style="--bgc: var(--color-green-500);" width="24" height="24" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="pen" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" ><path fill="currentColor" d="M362.7 19.3L314.3 67.7 444.3 197.7l48.4-48.4c25-25 25-65.5 0-90.5L453.3 19.3c-25-25-65.5-25-90.5 0zm-71 71L58.6 323.5c-10.4 10.4-18 23.3-22.2 37.4L1 481.2C-1.5 489.7 .8 498.8 7 505s15.3 8.5 23.7 6.1l120.3-35.4c14.1-4.2 27-11.8 37.4-22.2L421.7 220.3 291.7 90.3z"></path></svg>
+              </div>
+              <div class="caption">
+                <span>Submit your own brutal takes and get featured</span>
+              </div>
+            </div>
+
+
+            <a href="##" class="btn box-shadow btn-start">
+              <svg class="svg-inline--fa fa-rocket" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="rocket" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" data-fa-i2svg=""><path fill="currentColor" d="M156.6 384.9L125.7 354c-8.5-8.5-11.5-20.8-7.7-32.2c3-8.9 7-20.5 11.8-33.8L24 288c-8.6 0-16.6-4.6-20.9-12.1s-4.2-16.7 .2-24.1l52.5-88.5c13-21.9 36.5-35.3 61.9-35.3l82.3 0c2.4-4 4.8-7.7 7.2-11.3C289.1-4.1 411.1-8.1 483.9 5.3c11.6 2.1 20.6 11.2 22.8 22.8c13.4 72.9 9.3 194.8-111.4 276.7c-3.5 2.4-7.3 4.8-11.3 7.2v82.3c0 25.4-13.4 49-35.3 61.9l-88.5 52.5c-7.4 4.4-16.6 4.5-24.1 .2s-12.1-12.2-12.1-20.9V380.8c-14.1 4.9-26.4 8.9-35.7 11.9c-11.2 3.6-23.4 .5-31.8-7.8zM384 168a40 40 0 1 0 0-80 40 40 0 1 0 0 80z"></path></svg>
+              JOIN NOW - IT'S FREE
+            </a>
+
+          </div>
+        </div>
+
+        <div class="item-right box-shadow">
+          <h3>WHAT REBELS ARE SAYING</h3>
+          <div class="cards">
+            
+            <div class="card" style="--bgc:var(--color-red-50)">
+              <blockquote>"Finally, a blog that tells it like it is. No corporate BS, just pure truth about what's really happening in tech. This is the wake-up call our industry needed."</blockquote>
+              <div class="footer-flex">
+                <div class="img">
+                  <img src="images/avatar-4.avif" loading="lazy" alt="Mark T. photo">
+                </div>
+                <div class="caption">
+                  <h4>Mark T.</h4>
+                  <p>Senior Designer at Meta</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="card" style="--bgc:var(--color-blue-50)">
+              <blockquote>"The UX Review changed how I think about design. It's raw, honest, and exactly what our industry needs. Every article challenges my assumptions."</blockquote>
+              <div class="footer-flex">
+                <div class="img">
+                  <img src="images/avatar-5.jpg" loading="lazy" alt="ALEX M. photo">
+                </div>
+                <div class="caption">
+                  <h4>ALEX M.</h4>
+                  <p>Lead Developer at Stripe</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="card" style="--bgc:var(--color-purple-50)">
+              <blockquote>"The most authentic voice in digital culture. Every article challenges my assumptions and makes me think differently about the work I do."</blockquote>
+              <div class="footer-flex">
+                <div class="img">
+                  <img src="images/avatar-6.avif" loading="lazy" alt="James K. photo">
+                </div>
+                <div class="caption">
+                  <h4>James K.</h4>
+                  <p>Creative Director at Adobe</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+        <div class="footer-content">
+          <div class="ui">
+            <div class="logo">
+              <div class="img">
+                <svg class="svg-inline--fa fa-pen-nib text-black text-2xl" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="pen-nib" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" data-fa-i2svg=""><path fill="currentColor" d="M368.4 18.3L312.7 74.1 437.9 199.3l55.7-55.7c21.9-21.9 21.9-57.3 0-79.2L447.6 18.3c-21.9-21.9-57.3-21.9-79.2 0zM288 94.6l-9.2 2.8L134.7 140.6c-19.9 6-35.7 21.2-42.3 41L3.8 445.8c-3.8 11.3-1 23.9 7.3 32.4L164.7 324.7c-3-6.3-4.7-13.3-4.7-20.7c0-26.5 21.5-48 48-48s48 21.5 48 48s-21.5 48-48 48c-7.4 0-14.4-1.7-20.7-4.7L33.7 500.9c8.6 8.3 21.1 11.2 32.4 7.3l264.3-88.6c19.7-6.6 35-22.4 41-42.3l43.2-144.1 2.8-9.2L288 94.6z"></path></svg>
+              </div>
+              <h3>THE UX REVIEW</h3>
+            </div>
+            <p>Raw, unfiltered thoughts on tech, design, and digital culture. No compromise, no corporate speak, just brutal truth that matters.</p>
+          </div>
+
+          <div class="categories">
+            <h4>CATEGORIES</h4>
+            <ul>
+              <li><a href="##">TECH</a></li>
+              <li><a href="##">DESIGN</a></li>
+              <li><a href="##">CULTURE</a></li>
+              <li><a href="##">OPINION</a></li>
+              <li><a href="##">TUTORIALS</a></li>
+            </ul>
+          </div>
+
+          <div class="newsletter">
+            <h4>NEWSLETTER</h4>
+            <p>Get brutal insights delivered weekly. No spam, just truth that cuts through the noise.</p>
+            <input type="text" name="email" id="email" placeholder="YOUR EMAIL ADDRESS" required>
+            <a href="##" class="btn">SUBSCRIBE</a>
+          </div>
+
+        </div>
+
+        <div class="footer-copyright">
+          <div class="copy">
+            <p>&copy; 2025 The UX Review. ALL RIGHTS RESERVED. STAY BRUTAL.</p>
+          </div>
+          <div class="privacy">
+            <ul>
+              <li><a href="##">PRIVACY POLICY</a></li>
+              <li><a href="##">TERMS OF USE</a></li>
+              <li><a href="##">COOKIE POLICY</a></li>
+            </ul>
+          </div>
+        </div>
+    </div>
+  </footer>
+
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+    // 1. Get the main elements by their IDs
+    const menuOpenIcon = document.getElementById('menu-open-icon');
+    const menuCloseIcon = document.getElementById('menu-close-icon');
+    const mobileMenuOverlay = document.getElementById('menu');
+    });
+  </script>
+
+</body>
+</html>
